@@ -94,7 +94,7 @@ Une app simple avec 3 à 4 pages :
 
 ### 📋 Prérequis
 
-- **Python 3.12.9** via [pyenv](https://github.com/pyenv/pyenv)
+- **Python 3.10.6** via [pyenv](https://github.com/pyenv/pyenv)
 - **Git**
 - **Docker** et **Docker Compose** (optionnel)
 
@@ -106,11 +106,11 @@ Une app simple avec 3 à 4 pages :
 git clone https://github.com/RonanB400/decp_ml.git
 cd decp_ml
 
-# Installer Python 3.12.9 avec pyenv (si pas déjà fait)
-pyenv install 3.12.9
+# Installer Python 3.10.6 avec pyenv (si pas déjà fait)
+pyenv install 3.10.6
 
 # Créer et activer votre environnement virtuel
-pyenv virtualenv 3.12.9 decp_ml_env
+pyenv virtualenv 3.10.6 decp_ml_env
 pyenv local decp_ml_env
 
 # Installer les dépendances
@@ -156,9 +156,9 @@ docker-compose up --build
 ## 📁 Structure du projet
 
 ```
+
 decp_ml/
 ├── 📂 data/                    # Données sources (SQLite, CSV)
-│   ├── decp.sqlite            # Base DECP principale
 │   └── datalab.sqlite         # Base traitée
 ├── 📂 notebooks/              # Analyses exploratoires
 ├── 📂 src/                    # Code source principal
@@ -181,10 +181,13 @@ decp_ml/
 ├── .env.example               # Template des variables d'environnement
 ├── .envrc.example             # Template direnv (optionnel)
 ├── .python-version            # Version Python pour pyenv
+├── .gitignore                 # gitignore
+├── Makefile                   # Commandes bash groupées
 ├── requirements.txt           # Dépendances Python
 ├── docker-compose.yml         # Configuration Docker
 ├── Dockerfile                 # Image Docker
 └── README.md                  # Ce fichier
+
 ```
 
 ---
@@ -317,3 +320,5 @@ EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
 - ✅ Rapport d'analyse et recommandations
 
 ---
+
+
